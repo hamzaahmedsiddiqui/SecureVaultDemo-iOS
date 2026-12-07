@@ -216,7 +216,7 @@ This project is actively being built in public as a learning/portfolio exercise 
 ## Getting started
  
 ```bash
-git clone <repo-url>
+git clone https://github.com/hamzaahmedsiddiqui/SecureVaultDemo-iOS.git
 cd SecureVaultDemo
 ```
  
