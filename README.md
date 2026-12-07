@@ -197,9 +197,9 @@ This project is actively being built in public as a learning/portfolio exercise 
 | Access/refresh token session (`SessionManager` actor) | ✅ Done |
 | Keychain service | ✅ Done |
 | CI pipeline (build + test on every push/PR) | ✅ Done |
-| Face ID / Touch ID (`BiometricAuthenticator`) | 🟡 In progress |
+| Face ID / Touch ID (`BiometricAuthenticator`) |✅ Done|
 | Unit tests | 🟡 In progress |
-| Automatic app lock | ⬜ Not started |
+| Automatic app lock | 🟡 In progress |
 | Step-up re-authentication (simple Face ID re-prompt, no HW signing) | ⬜ Not started |
 | UI tests | ⬜ Not started |
 | Threat model / security documentation | ⬜ Not started |
